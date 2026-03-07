@@ -1,8 +1,11 @@
 'use client'
 
+import { useState } from 'react'
 import Link from 'next/link'
 
 export default function LandingPage() {
+  const [isVideoLoaded, setIsVideoLoaded] = useState(false)
+
   return (
     <div className="min-h-screen bg-white text-gray-900">
       {/* Navbar */}
@@ -45,6 +48,44 @@ export default function LandingPage() {
           <Link href="/login" className="bg-blue-600 text-white px-6 py-3 rounded font-semibold text-base hover:bg-blue-700 transition-all duration-300 animate-fade-in-delayed">
             browse services 🏃‍♂️‍➡️
           </Link>
+
+          <figure className="mt-10 mx-auto w-full max-w-4xl">
+            <figcaption className="mb-3 text-sm md:text-base text-gray-600">
+              Watch how booking works on Serwisely
+            </figcaption>
+            <div className="relative aspect-video w-full overflow-hidden rounded-2xl border border-gray-200 bg-gray-100 shadow-lg">
+              {!isVideoLoaded ? (
+                <button
+                  type="button"
+                  className="group relative h-full w-full"
+                  onClick={() => setIsVideoLoaded(true)}
+                  aria-label="Play Serwisely booking demo video"
+                >
+                  <img
+                    src="https://img.youtube.com/vi/f9RmfqGeOZU/hqdefault.jpg"
+                    alt="Serwisely booking process video thumbnail"
+                    className="h-full w-full object-cover"
+                  />
+                  <div className="absolute inset-0 bg-black/35 transition-colors group-hover:bg-black/25" />
+                  <div className="absolute inset-0 flex items-center justify-center">
+                    <span className="rounded-full bg-white/95 px-5 py-2 text-sm font-semibold text-gray-900 shadow-md">
+                      Play Demo
+                    </span>
+                  </div>
+                </button>
+              ) : (
+                <iframe
+                  className="h-full w-full"
+                  src="https://www.youtube.com/embed/f9RmfqGeOZU?rel=0"
+                  title="Serwisely service booking process demo"
+                  loading="lazy"
+                  allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                  referrerPolicy="strict-origin-when-cross-origin"
+                  allowFullScreen
+                />
+              )}
+            </div>
+          </figure>
         </section>
 
         {/* Pricing Section */}
@@ -127,15 +168,10 @@ export default function LandingPage() {
     </Link>
   </div>
 
-  <div className="text-gray-400 text-sm text-center md:text-left">
-    <p className="mb-1">Making services accessible to everyone</p>
-    <p className="text-xs">
-      Any feedback / improvements / queries? 
-      <a href="mailto:onevector60@gmail.com" className="text-blue-400 hover:text-blue-300 ml-1 transition-colors">
-        onevector60@gmail.com
-      </a>
-    </p>
-  </div>
+  <p className="text-gray-400 text-xs">
+    Making services accessible to everyone
+    anyfeedback/improvemnts/queries? reach us  onevector60@gmail.com
+  </p>
 
   <p className="text-gray-400 text-xs">
     © 2026 Serwisely. All rights reserved.
