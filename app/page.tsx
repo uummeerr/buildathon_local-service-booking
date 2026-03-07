@@ -11,9 +11,12 @@ export default function LandingPage() {
       {/* Navbar */}
       <nav className="fixed top-0 left-0 w-full bg-white border-b border-gray-200 z-50">
         <div className="flex justify-between items-center px-6 py-4 max-w-6xl mx-auto w-full">
-          <a href="/" className="font-bold text-xl text-blue-600">
-            serwisely
-          </a>
+          <a
+  href="/"
+  className="font-bold text-3xl text-blue-600 animate-bounce"
+>
+  Serwisely
+</a>
           <div className="flex items-center gap-2">
             <Link href="/login" className="bg-white text-black px-5 py-2.5 rounded border border-gray-300 hover:bg-gray-50 font-medium text-sm transition-all duration-300">
               Login
@@ -32,18 +35,18 @@ export default function LandingPage() {
           <div className="mb-8">
             <h1 className="text-5xl md:text-5xl font-bold leading-tight mb-4 text-gray-900 max-w-4xl mx-auto text-balance">
               <span className="block overflow-hidden">
-                <span className="inline-block animate-slide-up">book your services</span>
+                <span className="inline-block animate-slide-up">Book your services </span>
               </span>
               <span className="block overflow-hidden">
-                <span className="inline-block animate-slide-up-delayed">at ease with</span>
-              </span>
+                <span className="inline-block animate-slide-up-delayed">with ease</span>
+              </span> 
               <span className="block overflow-hidden">
-                <span className="inline-block animate-slide-up-delayed-2 text-blue-600">serwisely</span>
+                <span className="inline-block animate-slide-up-delayed-2 text-blue-600"> using Serwisely</span>
               </span>
             </h1>
           </div>
           <p className="text-base md:text-lg leading-relaxed text-gray-600 max-w-2xl mx-auto mb-8 text-balance animate-fade-in">
-            book service to your nearest locality with fastly comes up service
+          Book trusted services in your local area quickly and easily.
           </p>
           <Link href="/login" className="bg-blue-600 text-white px-6 py-3 rounded font-semibold text-base hover:bg-blue-700 transition-all duration-300 animate-fade-in-delayed">
             browse services 🏃‍♂️‍➡️
