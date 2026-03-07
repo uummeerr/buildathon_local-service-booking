@@ -127,9 +127,15 @@ export default function LandingPage() {
     </Link>
   </div>
 
-  <p className="text-gray-400 text-xs">
-    Making services accessible to everyone
-  </p>
+  <div className="text-gray-400 text-sm text-center md:text-left">
+    <p className="mb-1">Making services accessible to everyone</p>
+    <p className="text-xs">
+      Any feedback / improvements / queries? 
+      <a href="mailto:onevector60@gmail.com" className="text-blue-400 hover:text-blue-300 ml-1 transition-colors">
+        onevector60@gmail.com
+      </a>
+    </p>
+  </div>
 
   <p className="text-gray-400 text-xs">
     © 2026 Serwisely. All rights reserved.
