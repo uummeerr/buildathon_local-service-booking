@@ -62,7 +62,7 @@ export default function LandingPage() {
                   aria-label="Play Serwisely booking demo video"
                 >
                   <img
-                    src="https://img.youtube.com/vi/f9RmfqGeOZU/hqdefault.jpg"
+                    src="https://img.youtube.com/vi/t0YKE9VCndw/maxresdefault.jpg"
                     alt="Serwisely booking process video thumbnail"
                     className="h-full w-full object-cover"
                   />
@@ -76,7 +76,8 @@ export default function LandingPage() {
               ) : (
                 <iframe
                   className="h-full w-full"
-                  src="https://www.youtube.com/embed/f9RmfqGeOZU?rel=0"
+                  src="https://www.youtube.com/embed/t0YKE9VCndw?rel=0"
+                  
                   title="Serwisely service booking process demo"
                   loading="lazy"
                   allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
